@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio & CV</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              900: '#1e3a8a',
+            }
+          },
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            inter: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    body { font-family: 'Cairo', 'Inter', sans-serif; }
+    html[dir="ltr"] body { font-family: 'Inter', 'Cairo', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-tr from-brand-600 to-indigo-500 text-white flex items-center justify-center font-bold text-lg shadow-md shadow-brand-500/20">CV</span>
+        <span class="font-bold text-lg tracking-tight" data-i18n="name">اسم المستخدم</span>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold">
+        <a href="#about" class="hover:text-brand-600 dark:hover:text-brand-400 transition" data-i18n="nav_about">عني</a>
+        <a href="#skills" class="hover:text-brand-600 dark:hover:text-brand-400 transition" data-i18n="nav_skills">المهارات</a>
+        <a href="#experience" class="hover:text-brand-600 dark:hover:text-brand-400 transition" data-i18n="nav_exp">الخبرات والتعليم</a>
+        <a href="#projects" class="hover:text-brand-600 dark:hover:text-brand-400 transition" data-i18n="nav_projects">المشاريع</a>
+        <a href="#contact" class="hover:text-brand-600 dark:hover:text-brand-400 transition" data-i18n="nav_contact">تواصل معي</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <!-- Lang Toggle -->
+        <button id="langToggle" class="px-3 py-1.5 text-xs font-semibold rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          English
+        </button>
+        <!-- Dark/Light Toggle -->
+        <button id="themeToggle" class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon dark:hidden"></i>
+          <i class="fa-solid fa-sun hidden dark:inline text-amber-400"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="py-16 md:py-24 px-4 bg-gradient-to-b from-brand-50/50 to-transparent dark:from-slate-900/40">
+    <div class="max-w-4xl mx-auto text-center space-y-6">
+      <div class="relative inline-block">
+        <div class="w-28 h-28 md:w-36 md:h-36 rounded-full overflow-hidden ring-4 ring-brand-500/30 p-1 mx-auto bg-white dark:bg-slate-800 shadow-xl">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Profile" class="w-full h-full object-cover rounded-full" />
+        </div>
+        <span class="absolute bottom-1 right-2 w-5 h-5 bg-emerald-500 border-2 border-white dark:border-slate-900 rounded-full" title="متاح للعمل"></span>
+      </div>
+
+      <div>
+        <h1 class="text-3xl md:text-5xl font-extrabold text-slate-900 dark:text-white" data-i18n="hero_title">مرحباً، أنا محمد أحمد</h1>
+        <p class="text-lg md:text-xl text-brand-600 dark:text-brand-400 font-semibold mt-2" data-i18n="hero_subtitle">طبيب وباحث وشغوف بالبرمجيات والذكاء الاصطناعي</p>
+      </div>
+
+      <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed" data-i18n="hero_desc">
+        أعمل على دمج المعرفة الطبية والأكاديمية مع الحلول التقنية الحديثة. أسعى دائماً لبناء منتجات رقمية سهلة الاستخدام ومؤثرة.
+      </p>
+
+      <!-- Quick Action Buttons -->
+      <div class="flex flex-wrap justify-center gap-3 pt-2">
+        <a href="#contact" class="px-6 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-medium shadow-md shadow-brand-500/20 transition flex items-center gap-2">
+          <i class="fa-solid fa-paper-plane"></i>
+          <span data-i18n="btn_contact">تواصل معي الآن</span>
+        </a>
+        <a href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-medium shadow-md shadow-emerald-600/20 transition flex items-center gap-2">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span data-i18n="btn_whatsapp">واتساب مباشر</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-16 px-4 max-w-5xl mx-auto w-full">
+    <h2 class="text-2xl md:text-3xl font-bold mb-8 text-center" data-i18n="skills_title">المهارات والقدرات</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+        <div class="text-brand-600 text-2xl"><i class="fa-solid fa-laptop-code"></i></div>
+        <h3 class="font-bold text-lg" data-i18n="skills_cat_1">البرمجة والتقنية</h3>
+        <ul class="text-sm space-y-2 text-slate-600 dark:text-slate-400">
+          <li>• JavaScript / TypeScript & Python</li>
+          <li>• React, Tailwind CSS & HTML5</li>
+          <li>• Supabase, REST APIs & Node.js</li>
+        </ul>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+        <div class="text-brand-600 text-2xl"><i class="fa-solid fa-stethoscope"></i></div>
+        <h3 class="font-bold text-lg" data-i18n="skills_cat_2">العلوم الطبية والأكاديمية</h3>
+        <ul class="text-sm space-y-2 text-slate-600 dark:text-slate-400">
+          <li>• Renal Physiology & Clinical Concepts</li>
+          <li>• Medical Research & Data Synthesis</li>
+          <li>• Academic Organization & Notetaking</li>
+        </ul>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+        <div class="text-brand-600 text-2xl"><i class="fa-solid fa-toolbox"></i></div>
+        <h3 class="font-bold text-lg" data-i18n="skills_cat_3">الإنتاجية والأدوات</h3>
+        <ul class="text-sm space-y-2 text-slate-600 dark:text-slate-400">
+          <li>• Notion / Notion AI Workflows</li>
+          <li>• Git, GitHub & GitHub Codespaces</li>
+          <li>• Community Management & Moderation</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Social Hub -->
+  <section id="contact" class="py-16 px-4 bg-slate-100/70 dark:bg-slate-900/50 mt-auto border-t border-slate-200 dark:border-slate-800">
+    <div class="max-w-4xl mx-auto space-y-10">
+      <div class="text-center space-y-2">
+        <h2 class="text-2xl md:text-3xl font-bold" data-i18n="contact_heading">وسائل التواصل والشبكات الاجتماعية</h2>
+        <p class="text-slate-600 dark:text-slate-400 text-sm md:text-base" data-i18n="contact_subheading">يمكنك مراسلتي مباشرة عبر النموذج أدناه أو نسخ بيانات الاتصال بضغطة واحدة</p>
+      </div>
+
+      <!-- Quick Copy Badges -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+        <!-- Email Copy -->
+        <button onclick="copyToClipboard('contact@example.com', 'تم نسخ البريد الإلكتروني!')" class="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-brand-500 transition flex items-center justify-between text-right group">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 flex items-center justify-center">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <div class="text-xs text-slate-500 dark:text-slate-400" data-i18n="lbl_email">البريد الإلكتروني</div>
+              <div class="text-sm font-semibold">contact@example.com</div>
+            </div>
+          </div>
+          <i class="fa-regular fa-copy text-slate-400 group-hover:text-brand-500 transition"></i>
+        </button>
+
+        <!-- Phone Copy -->
+        <button onclick="copyToClipboard('+20 100 000 0000', 'تم نسخ رقم الهاتف!')" class="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-brand-500 transition flex items-center justify-between text-right group">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-emerald-50 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <div class="text-xs text-slate-500 dark:text-slate-400" data-i18n="lbl_phone">رقم الهاتف</div>
+              <div class="text-sm font-semibold dir-ltr">+20 100 000 0000</div>
+            </div>
+          </div>
+          <i class="fa-regular fa-copy text-slate-400 group-hover:text-brand-500 transition"></i>
+        </button>
+
+        <!-- Social Links List -->
+        <div class="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-around">
+          <a href="https://linkedin.com" target="_blank" class="w-10 h-10 rounded-lg flex items-center justify-center hover:bg-slate-100 dark:hover:bg-slate-700 text-blue-700 transition" title="LinkedIn"><i class="fa-brands fa-linkedin-in text-lg"></i></a>
+          <a href="https://github.com" target="_blank" class="w-10 h-10 rounded-lg flex items-center justify-center hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-900 dark:text-white transition" title="GitHub"><i class="fa-brands fa-github text-lg"></i></a>
+          <a href="https://t.me" target="_blank" class="w-10 h-10 rounded-lg flex items-center justify-center hover:bg-slate-100 dark:hover:bg-slate-700 text-sky-500 transition" title="Telegram"><i class="fa-brands fa-telegram text-lg"></i></a>
+          <a href="https://x.com" target="_blank" class="w-10 h-10 rounded-lg flex items-center justify-center hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 transition" title="X (Twitter)"><i class="fa-brands fa-x-twitter text-lg"></i></a>
+        </div>
+      </div>
+
+      <!-- Contact Form connected to Backend -->
+      <form id="contactForm" class="p-6 md:p-8 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-4 shadow-sm">
+        <h3 class="text-lg font-bold" data-i18n="form_title">أرسل رسالة مباشرة</h3>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold mb-1" data-i18n="lbl_name">الاسم</label>
+            <input type="text" id="senderName" required class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 text-sm" placeholder="اسمك الكريم" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1" data-i18n="lbl_sender_email">البريد الإلكتروني</label>
+            <input type="email" id="senderEmail" required class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 text-sm" placeholder="example@email.com" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold mb-1" data-i18n="lbl_msg">الرسالة</label>
+          <textarea id="senderMessage" rows="4" required class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 text-sm" placeholder="اكتب تفاصيل رسالتك أو استفسارك هنا..."></textarea>
+        </div>
+
+        <button type="submit" id="submitBtn" class="w-full py-2.5 rounded-lg bg-brand-600 hover:bg-brand-700 text-white font-medium text-sm transition flex items-center justify-center gap-2">
+          <i class="fa-solid fa-paper-plane"></i>
+          <span data-i18n="btn_send">إرسال الرسالة</span>
+        </button>
+
+        <div id="formStatus" class="hidden text-sm text-center font-medium p-2 rounded-lg"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center text-xs text-slate-500 border-t border-slate-200 dark:border-slate-800">
+    <p>© <span id="currentYear"></span> All rights reserved.</p>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-slate-900 text-white dark:bg-white dark:text-slate-900 px-4 py-2 rounded-full shadow-lg text-xs font-semibold transition-opacity duration-300 opacity-0 pointer-events-none z-50">
+    تم النسخ بنجاح!
+  </div>
+
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Dark/Light Mode
+    const themeToggle = document.getElementById('themeToggle');
+    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+    themeToggle.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      localStorage.theme = document.documentElement.classList.contains('dark') ? 'dark' : 'light';
+    });
+
+    // Language Toggle
+    const langToggle = document.getElementById('langToggle');
+    let currentLang = 'ar';
+    const translations = {
+      ar: {
+        name: "محمد أحمد",
+        nav_about: "عني",
+        nav_skills: "المهارات",
+        nav_exp: "الخبرات والتعليم",
+        nav_projects: "المشاريع",
+        nav_contact: "تواصل معي",
+        hero_title: "مرحباً، أنا محمد أحمد",
+        hero_subtitle: "طبيب وباحث وشغوف بالبرمجيات والذكاء الاصطناعي",
+        hero_desc: "أعمل على دمج المعرفة الطبية والأكاديمية مع الحلول التقنية الحديثة. أسعى دائماً لبناء منتجات رقمية سهلة الاستخدام ومؤثرة.",
+        btn_contact: "تواصل معي الآن",
+        btn_whatsapp: "واتساب مباشر",
+        skills_title: "المهارات والقدرات",
+        skills_cat_1: "البرمجة والتقنية",
+        skills_cat_2: "العلوم الطبية والأكاديمية",
+        skills_cat_3: "الإنتاجية والأدوات",
+        contact_heading: "وسائل التواصل والشبكات الاجتماعية",
+        contact_subheading: "يمكنك مراسلتي مباشرة عبر النموذج أدناه أو نسخ بيانات الاتصال بضغطة واحدة",
+        lbl_email: "البريد الإلكتروني",
+        lbl_phone: "رقم الهاتف",
+        form_title: "أرسل رسالة مباشرة",
+        lbl_name: "الاسم",
+        lbl_sender_email: "البريد الإلكتروني",
+        lbl_msg: "الرسالة",
+        btn_send: "إرسال الرسالة",
+        lang_btn: "English"
+      },
+      en: {
+        name: "Mohamed Ahmed",
+        nav_about: "About",
+        nav_skills: "Skills",
+        nav_exp: "Experience",
+        nav_projects: "Projects",
+        nav_contact: "Contact",
+        hero_title: "Hi, I am Mohamed Ahmed",
+        hero_subtitle: "Medical Student & Software Enthusiast",
+        hero_desc: "Bridging the gap between medical knowledge and modern software solutions. Passionate about building purposeful and high-quality web applications.",
+        btn_contact: "Get in Touch",
+        btn_whatsapp: "Direct WhatsApp",
+        skills_title: "Skills & Expertise",
+        skills_cat_1: "Software & Web Tech",
+        skills_cat_2: "Medical & Academic",
+        skills_cat_3: "Productivity & Tools",
+        contact_heading: "Contact & Social Hub",
+        contact_subheading: "Send a direct message or copy my contact details in one click",
+        lbl_email: "Email Address",
+        lbl_phone: "Phone Number",
+        form_title: "Send a Direct Message",
+        lbl_name: "Your Name",
+        lbl_sender_email: "Email Address",
+        lbl_msg: "Your Message",
+        btn_send: "Send Message",
+        lang_btn: "العربية"
+      }
+    };
+
+    langToggle.addEventListener('click', () => {
+      currentLang = currentLang === 'ar' ? 'en' : 'ar';
+      document.documentElement.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+      document.documentElement.setAttribute('lang', currentLang);
+      langToggle.textContent = translations[currentLang].lang_btn;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[currentLang][key]) {
+          el.textContent = translations[currentLang][key];
+        }
+      });
+    });
+
+    // Copy to clipboard
+    function copyToClipboard(text, message) {
+      navigator.clipboard.writeText(text).then(() => {
+        showToast(message);
+      });
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0');
+      toast.classList.add('opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0');
+      }, 2500);
+    }
+
+    // Backend Form Submission
+    const contactForm = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+    const submitBtn = document.getElementById('submitBtn');
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>جاري الإرسال...</span>';
+
+      const payload = {
+        name: document.getElementById('senderName').value,
+        email: document.getElementById('senderEmail').value,
+        message: document.getElementById('senderMessage').value
+      };
+
+      try {
+        const res = await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await res.json();
+        if (res.ok && data.success) {
+          formStatus.className = 'text-sm text-center font-medium p-3 rounded-lg bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 block';
+          formStatus.textContent = currentLang === 'ar' ? 'تم إرسال رسالتك بنجاح! شكراً لتواصلك.' : 'Your message has been sent successfully!';
+          contactForm.reset();
+        } else {
+          throw new Error(data.message || 'Error');
+        }
+      } catch (err) {
+        formStatus.className = 'text-sm text-center font-medium p-3 rounded-lg bg-rose-100 dark:bg-rose-900/40 text-rose-700 dark:text-rose-300 block';
+        formStatus.textContent = currentLang === 'ar' ? 'حدث خطأ أثناء الإرسال، برجاء المحاولة لاحقاً.' : 'Failed to send message. Please try again later.';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> <span>' + (currentLang === 'ar' ? 'إرسال الرسالة' : 'Send Message') + '</span>';
+      }
+    });
+  </script>
+</body>
+</html>
