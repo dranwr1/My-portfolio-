@@ -1,51 +1,60 @@
-# 🌟 Professional CV & Portfolio Website
+# Portfolio and CV
 
-موقع سيرة ذاتية (CV / Portfolio) متكامل وجاهز للرفع على **GitHub** والاستضافة على أي منصة (Render, Railway, Vercel, Supabase).
+موقع سيرة ذاتية احترافي ثنائي اللغة مبني بـ HTML وCSS وJavaScript مع خادم Express خفيف.
 
-## 🚀 المميزات
-- **الواجهة الأمامية (Frontend):**
-  - متجاوبة 100% مع كافة الشاشات (Mobile & Desktop).
-  - دعم كامل للغتين (العربية والإنجليزية) وتغيير اتجاه الكتابة `RTL / LTR`.
-  - الوضع الليلي والنهاري (Dark / Light Mode) مع حفظ التفضيل.
-  - مركز تواصل متكامل مع إمكانية نسخ البريد والهاتف بضغطة واحدة، وروابط واتساب، لينكد إن، جيت هب.
-- **الواجهة الخلفية (Backend):**
-  - خادم **Node.js + Express** مدمج يستقبل طلبات نموذج المراسلة `/api/contact`.
-  - كود بديل جاهز لـ **Supabase Edge Function** في مجلد `supabase/functions/contact/`.
+## المميزات
 
----
+- واجهة متجاوبة للهواتف والشاشات المكتبية.
+- دعم كامل للعربية واتجاه RTL والإنجليزية واتجاه LTR.
+- وضع فاتح وداكن يحفظ تفضيلات المستخدم.
+- أقسام منفصلة: نبذة، مهارات، خبرات، مشاريع، وتواصل.
+- نموذج تواصل موصل بنهاية `/api/contact`.
+- بنية ملفات واضحة وملفات SEO أساسية.
 
-## 🛠 طريقة التشغيل محلياً (Local Setup)
+## البنية
 
-1. فك ضغط الملف وتوجه إلى المجلد:
-   ```bash
-   cd cv-portfolio-fullstack
-   ```
+```text
+public/
+  index.html
+  robots.txt
+  sitemap.xml
+  assets/
+    css/styles.css
+    js/main.js
+    images/favicon.svg
+src/
+  server.js
+```
 
-2. تثبيت الحزم:
-   ```bash
-   npm install
-   ```
-
-3. تشغيل الخادم:
-   ```bash
-   npm start
-   ```
-   أو في وضع التطوير:
-   ```bash
-   npm run dev
-   ```
-
-4. افتح المتصفح على: `http://localhost:3000`
-
----
-
-## 📤 طريقة الرفع على GitHub
+## التشغيل
 
 ```bash
-git init
-git add .
-git commit -m "Initial commit - CV portfolio with backend"
-git branch -M main
-git remote add origin https://github.com/USERNAME/REPO_NAME.git
-git push -u origin main
+npm install
+npm start
+```
+
+لبيئة التطوير مع إعادة التشغيل التلقائية:
+
+```bash
+npm run dev
+```
+
+يفتح الموقع افتراضيًا على `http://localhost:3000`.
+
+## إعدادات البيئة
+
+انسخ `.env.example` إلى `.env` عند الحاجة:
+
+```text
+PORT=3000
+NODE_ENV=development
+CONTACT_WEBHOOK_URL=
+```
+
+عند ضبط `CONTACT_WEBHOOK_URL` ترسل الرسائل عبر POST بصيغة JSON. دون إعداد رابط، تُكتب رسالة الاتصال في سجلات الخادم فقط.
+
+## التحقق
+
+```bash
+npm run check
 ```

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="الملف الشخصي لـ محمد أحمد — طبيب باحث ومطور مهتم بالذكاء الاصطناعي والتحول الرقمي في الرعاية الصحية.">
+  <meta property="og:title" content="محمد أحمد | الطب والتقنية">
+  <meta property="og:description" content="طبيب باحث ومطور مهتم ببناء حلول رقمية ذات أثر حقيقي.">
+  <meta property="og:type" content="website">
+  <title>محمد أحمد | طبيب ومطور</title>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script>
+    try {
+      if (localStorage.theme === 'dark' || (!localStorage.theme && matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      }
+    } catch (_) {}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="الانتقال إلى الرئيسية">
+        <span class="brand-mark">MA</span>
+        <span data-i18n="name">محمد أحمد</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">القائمة</span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="#about" data-i18n="navAbout">عني</a>
+        <a href="#skills" data-i18n="navSkills">المهارات</a>
+        <a href="#experience" data-i18n="navExperience">الخبرات</a>
+        <a href="#projects" data-i18n="navProjects">المشاريع</a>
+        <a href="#contact" data-i18n="navContact">تواصل</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-button" id="langToggle" type="button" aria-label="تغيير اللغة">EN</button>
+        <button class="icon-button" id="themeToggle" type="button" aria-label="تغيير المظهر">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="eyebrow">الطب · البحث العلمي · التقنية</p>
+          <h1 data-i18n="heroTitle">أحوّل المعرفة الطبية إلى<br><span>حلول رقمية مؤثرة</span></h1>
+          <p class="hero-description" data-i18n="heroDescription">طبيب وباحث مهتم ببناء تجارب رقمية واضحة، وتحليل البيانات، وتطوير أدوات تدعم التعلم والرعاية الصحية.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects" data-i18n="viewWork">استعرض أعمالي</a>
+            <a class="button button-secondary" href="#contact" data-i18n="contactMe">تواصل معي</a>
+          </div>
+          <div class="hero-meta" aria-label="بيانات مختصرة">
+            <div><strong>3+</strong><span data-i18n="statYears">سنوات خبرة</span></div>
+            <div><strong>12+</strong><span data-i18n="statProjects">مشروعًا</span></div>
+            <div><strong>5+</strong><span data-i18n="statTopics">مجالات اهتمام</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="صورة الملف الشخصي">
+          <div class="portrait-frame">
+            <div class="portrait-placeholder" role="img" aria-label="صورة تعريفية">
+              <span>MA</span>
+            </div>
+          </div>
+          <div class="status-card"><span class="status-dot"></span><span data-i18n="available">متاح للتعاون</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="aboutKicker">نبذة مختصرة</p>
+          <h2 data-i18n="aboutTitle">خبرة طبية بعقلية تقنية</h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-lead" data-i18n="aboutLead">أجمع بين الدقة العلمية والابتكار الرقمي لتحويل الأفكار المعقدة إلى منتجات سهلة الاستخدام وذات قيمة قابلة للقياس.</p>
+          <div class="about-copy">
+            <p data-i18n="aboutText1">أهتم بالبحوث الصحية، وتصميم واجهات التعليم، وتحليل البيانات. أسعى للعمل مع فرق تجمع الطب والتقنية لصناعة حلول أفضل للمتعلم والمريض.</p>
+            <p data-i18n="aboutText2">طريقتي تعتمد على التعلم المستمر، التوثيق الجيد، والتواصل الواضح بين التخصصات المختلفة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="skillsKicker">المعرفة والأدوات</p>
+          <h2 data-i18n="skillsTitle">المهارات والقدرات</h2>
+        </div>
+        <div class="cards-grid skills-grid">
+          <article class="card">
+            <span class="card-number">01</span>
+            <h3 data-i18n="skill1Title">التقنية والبرمجة</h3>
+            <p data-i18n="skill1Text">بناء واجهات ويب متجاوبة وتنظيم بيانات وتطبيقات عملية.</p>
+            <ul><li>HTML / CSS / JavaScript</li><li>Node.js & REST APIs</li><li>Git & GitHub</li></ul>
+          </article>
+          <article class="card">
+            <span class="card-number">02</span>
+            <h3 data-i18n="skill2Title">الطب والبحث العلمي</h3>
+            <p data-i18n="skill2Text">فهم المحتوى السريري وكتابة وترتيب المراجع العلمية بدقة.</p>
+            <ul><li data-i18n="skill2Item1">فسيولوجيا وأساسيات سريرية</li><li data-i18n="skill2Item2">مراجعة وتوليف الأدلة</li><li data-i18n="skill2Item3">عرض المعلومات الطبية</li></ul>
+          </article>
+          <article class="card">
+            <span class="card-number">03</span>
+            <h3 data-i18n="skill3Title">البيانات والإنتاجية</h3>
+            <p data-i18n="skill3Text">تنظيم المعرفة والعمل التعاوني وتحويل الأفكار إلى خطط قابلة للتنفيذ.</p>
+            <ul><li data-i18n="skill3Item1">تصميم سير العمل</li><li data-i18n="skill3Item2">التحليل والمحتوى الأكاديمي</li><li data-i18n="skill3Item3">إدارة المشاريع والأدوات الرقمية</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="experienceKicker">مسيرة وإنجازات</p>
+          <h2 data-i18n="experienceTitle">الخبرات والتعليم</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <time>2024 — الآن</time>
+            <div><h3 data-i18n="exp1Title">مشاريع تقنية وصحية</h3><p data-i18n="exp1Text">تطوير مفاهيم رقمية وأدوات تعليمية تدمج المعرفة الطبية بتقنيات الويب والذكاء الاصطناعي.</p></div>
+          </article>
+          <article class="timeline-item">
+            <time>2022 — 2024</time>
+            <div><h3 data-i18n="exp2Title">العمل الأكاديمي والبحثي</h3><p data-i18n="exp2Text">تنظيم المحتوى العلمي، مراجعة المراجع، والمشاركة في مبادرات تعليمية ومجتمعية.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="projectsKicker">مختارات</p>
+          <h2 data-i18n="projectsTitle">مشاريع مختارة</h2>
+        </div>
+        <div class="cards-grid projects-grid">
+          <article class="project-card">
+            <div class="project-icon">01</div>
+            <p class="project-type" data-i18n="project1Type">منصة تعليمية</p>
+            <h3 data-i18n="project1Title">مركز تعلم طبية</h3>
+            <p data-i18n="project1Text">واجهة منظمة للمحاضرات والمراجع العلمية مع تجربة تصفح واضحة ومتجاوبة.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-icon">02</div>
+            <p class="project-type" data-i18n="project2Type">أداة إنتاجية</p>
+            <h3 data-i18n="project2Title">لوحة إدارة المعرفة</h3>
+            <p data-i18n="project2Text">نظام شخصي لتنظيم الملاحظات والمراجع والمشاريع الأكاديمية في مكان واحد.</p>
+            <div class="tags"><span>Node.js</span><span>REST API</span><span>UX</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-icon">03</div>
+            <p class="project-type" data-i18n="project3Type">تجربة رقمية</p>
+            <h3 data-i18n="project3Title">ملف أعمال احترافي</h3>
+            <p data-i18n="project3Text">هوية رقمية ثنائية اللغة تعرض الخبرات والمشاريع بتصميم سريع ومتاح للجميع.</p>
+            <div class="tags"><span>Responsive</span><span>i18n</span><span>Express</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-kicker" data-i18n="contactKicker">لنبدأ حوارًا</p>
+          <h2 data-i18n="contactTitle">هل لديك فكرة أو فرصة تعاون؟</h2>
+          <p data-i18n="contactDescription">يسعدني التواصل لمناقشة مشاريع التعليم، البحث، أو التطوير الرقمي.</p>
+          <div class="contact-links">
+            <a href="mailto:contact@example.com"><span data-i18n="emailLabel">البريد الإلكتروني</span><strong>contact@example.com</strong></a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>github.com</strong></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>linkedin.com</strong></a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="field"><label for="senderName" data-i18n="nameLabel">الاسم</label><input id="senderName" name="name" autocomplete="name" maxlength="80" required></div>
+            <div class="field"><label for="senderEmail" data-i18n="emailInputLabel">البريد الإلكتروني</label><input id="senderEmail" name="email" type="email" autocomplete="email" maxlength="120" required></div>
+          </div>
+          <div class="field"><label for="senderMessage" data-i18n="messageLabel">الرسالة</label><textarea id="senderMessage" name="message" rows="5" maxlength="2000" required></textarea></div>
+          <button class="button button-primary submit-button" id="submitBtn" type="submit" data-i18n="sendMessage">إرسال الرسالة</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear"></span> <span data-i18n="name">محمد أحمد</span></p>
+      <a href="#home" data-i18n="backTop">العودة للأعلى ↑</a>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
