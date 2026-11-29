@@ -1,0 +1,21 @@
+{
+  "name": "my-cv-portfolio",
+  "version": "1.0.0",
+  "description": "Professional CV & Portfolio website with contact hub and Express backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": ["portfolio", "cv", "resume", "express", "tailwind"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
