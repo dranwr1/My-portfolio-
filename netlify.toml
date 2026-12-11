@@ -1,0 +1,5 @@
+[build]
+  # Plain HTML/CSS/JS site: there is no compile step. The project's own
+  # check script syntax-checks the JavaScript so a broken file fails the deploy.
+  command = "npm run check"
+  publish = "public"
